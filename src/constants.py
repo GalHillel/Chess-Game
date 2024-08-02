@@ -1,0 +1,25 @@
+import os.path
+import pygame
+from Game.utils import BOARD_SIZE
+
+FPS = 60
+WINDOW_WIDTH, WINDOW_HEIGHT = 1024, 1024
+BOARD_HEIGHT = BOARD_WIDTH = min(WINDOW_WIDTH, WINDOW_HEIGHT)
+SQUARE_SIZE = WINDOW_HEIGHT / BOARD_SIZE
+ASSETS_FOLDER = "src/assets"
+ICON_PATH = os.path.join(ASSETS_FOLDER, "wp.png")
+ICON_SIZE = 32
+HEADER_TEXT = "Chess"
+PLAY_WITH_AI_TEXT = "Play With AI Mode"
+TWO_PLAYERS_TEXT = "2 Players Mode"
+QUIT_TEXT = "Quit"
+SELECT_AI_LEVEL_TEXT = "Select AI Level"
+AI_LEVEL = 3
+BUTTON_FONT_SIZE = 30
+HEADER_FONT_SIZE = 90
+
+
+BACKGROUND_COLOR_OUTER = pygame.Color("#02C8D2")
+BACKGROUND_COLOR_INNER = pygame.Color("#00A2E8")
+BUTTON_HOVER_COLOR = pygame.Color("#228B3D")  # Darker shade of green
+BUTTON_COLOR = pygame.Color("#2BB14C")
